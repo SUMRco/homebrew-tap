@@ -1,26 +1,26 @@
 class Sumr < Formula
   desc "SUMR CLI"
   homepage "https://sumr.co"
-  version "0.7.0"
+  version "0.8.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/SUMRco/homebrew-tap/releases/download/sumr-v0.7.0/sumr-darwin-arm64.tar.gz"
-      sha256 "b7ebc5787ddbb353629cb0942d57972092e7ba09d483d8f60feb53150a2f5c76"
+      url "https://github.com/SUMRco/homebrew-tap/releases/download/sumr-v0.8.0/sumr-darwin-arm64.tar.gz"
+      sha256 "f728bd1d5da84da4a27695accb580d045df738afba3f238b7cd910450599cb93"
     else
-      url "https://github.com/SUMRco/homebrew-tap/releases/download/sumr-v0.7.0/sumr-darwin-x64.tar.gz"
-      sha256 "2ea91d506d0f6769a822373da14f98c3f12617fe855b8a323803e6576a35a9ee"
+      url "https://github.com/SUMRco/homebrew-tap/releases/download/sumr-v0.8.0/sumr-darwin-x64.tar.gz"
+      sha256 "ecd6f01ddc3e59720183017bb24e3bb79c7eb23c5b1b819077d931115549bba8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/SUMRco/homebrew-tap/releases/download/sumr-v0.7.0/sumr-linux-arm64.tar.gz"
-      sha256 "8dbba00fbb2396af3b854c96304b28f0974d770832d7c1401222d525906559b5"
+      url "https://github.com/SUMRco/homebrew-tap/releases/download/sumr-v0.8.0/sumr-linux-arm64.tar.gz"
+      sha256 "a4bf450c2c0cdb650035b46ed2cb250d44247970c9b9d223959d0ed1d72dd8f4"
     else
-      url "https://github.com/SUMRco/homebrew-tap/releases/download/sumr-v0.7.0/sumr-linux-x64.tar.gz"
-      sha256 "d9130769437f56cc9c32dc19bf747d76db0bee55dd46632aac1754e4914a7f6b"
+      url "https://github.com/SUMRco/homebrew-tap/releases/download/sumr-v0.8.0/sumr-linux-x64.tar.gz"
+      sha256 "60d5a5781ffa4ed44907d142802bcd39af93a8fc6c24919fe1cc3879fb0d03e9"
     end
   end
 
